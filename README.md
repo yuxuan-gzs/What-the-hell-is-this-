@@ -1,5 +1,7 @@
 # What the hell is this?
 
+<img src="logo.png" width="128" align="right" alt="模组封面">
+
 把当前已加载模组的**物品 / 方块 / 生物（实体）材质**批量导出为 `32×32` 与 `128×128` 两种尺寸的 PNG，  
 同时生成可直接提供给 [mcmod](https://www.mcmod.cn/) 资料批量导入的 JSON 清单。
 

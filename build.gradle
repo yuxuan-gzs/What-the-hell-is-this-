@@ -53,6 +53,11 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
 sourceSets.main.resources.srcDir generateModMetadata
 neoForge.ideSyncTask generateModMetadata
 
+// 模组封面：根目录下的 logo.png 会被复制到 jar 根目录，供 neoforge.mods.toml 的 logoFile 引用
+processResources {
+    from('logo.png')
+}
+
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
 }

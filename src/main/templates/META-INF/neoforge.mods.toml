@@ -9,6 +9,8 @@ authors="${mod_authors}"
 # 让 jar 在旧版加载器上给出「版本不匹配」而不是含义模糊的
 # "Missing ModLoader in file"。
 modLoader="javafml"
+# jar 根目录下的封面图，模组列表与 mcmod 页都会用它
+logoFile="logo.png"
 description='''${mod_description}'''
 
 # 该模组只在客户端执行实际导出（读取客户端资源包中的贴图），
