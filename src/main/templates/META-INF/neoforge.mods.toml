@@ -1,0 +1,28 @@
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="${mod_authors}"
+# 26.2 的 MDK 模板已省略该字段（FML 11 会自动识别），但显式声明可以
+# 让 jar 在旧版加载器上给出「版本不匹配」而不是含义模糊的
+# "Missing ModLoader in file"。
+modLoader="javafml"
+description='''${mod_description}'''
+
+# 该模组只在客户端执行实际导出（读取客户端资源包中的贴图），
+# 但指令注册在通用侧完成，以便联机时由服务端广播命令树。
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[${neo_version},)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="BOTH"

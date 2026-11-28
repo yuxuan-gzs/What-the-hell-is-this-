@@ -1,0 +1,14 @@
+# 统一换行处理：源码按平台自动转换，Windows 脚本保持 CRLF
+* text=auto
+*.java text eol=lf
+*.gradle text eol=lf
+*.properties text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 二进制
+*.jar binary
+*.png binary
+*.zip binary

@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+run/
+runs/
+run-data/
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 模组输出（导出结果不进入版本库）
+yxtex-export/
+
+# 构建日志
+build-log.txt
